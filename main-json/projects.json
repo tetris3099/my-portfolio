@@ -1,32 +1,32 @@
 [
   {
-    "name": "worqlo",
+    "name": "ocparts",
     "visitBtn": {
       "en": "Visit website",
       "uk": "Переглянути веб-сайт",
       "ru": "Посетить веб-сайт"
     },
     "description": {
-      "en": "Development and integration of webinar functionality for a marketing website on WordPress.</br> </br> Implemented pages: webinars listing, single webinar, webinar view page.",
-      "uk": "Розробка та інтеграція функціоналу вебінарів для маркетингового сайту на WordPress.</br> </br> Реалізовані сторінки: список вебінарів, сторінка вебінару, сторінка перегляду.",
-      "ru": "Разработка и интеграция функционала вебинаров для маркетингового сайта на WordPress.</br> </br> Реализованы страницы: список вебинаров, страница вебинара, страница просмотра."
+      "en": "Custom WordPress and WooCommerce theme built from scratch without page builders. </br> </br> Implemented a hub structure with categories and subcategories, custom catalog filters, redirects, a custom mega menu, ACF/SCF fields, and frontend bundling with Webpack.",
+      "uk": "Кастомна тема WordPress та WooCommerce з нуля без конструкторів сторінок. </br> </br> Реалізовано хаб із категоріями та підкатегоріями, кастомні фільтри каталогу, редиректи, кастомне мегаменю, поля ACF/SCF та збірку фронтенду через Webpack.",
+      "ru": "Кастомная тема WordPress и WooCommerce с нуля без конструкторов страниц. </br> </br> Реализованы хаб с категориями и подкатегориями, кастомные фильтры каталога, редиректы, кастомное мегаменю, поля ACF/SCF и сборка фронтенда через Webpack."
     },
     "features": {
-      "en": "- custom post type & taxonomy </br> - AJAX filtering, pagination and search (Fetch API) </br> - registration form with validation </br> - database storage for submissions </br> - email notifications (upcoming / on-demand logic) </br> - dynamic UI updates without page reload </br> - layout adaptation for WordPress",
-      "uk": "- кастомний тип записів та таксономія </br> - AJAX-фільтрація, пагінація та пошук (Fetch API) </br> - форма реєстрації з валідацією </br> - збереження заявок у базі даних </br> - email-сповіщення (upcoming / on-demand) </br> - динамічне оновлення інтерфейсу без перезавантаження </br> - адаптація верстки під WordPress",
-      "ru": "- кастомный тип записей и таксономия </br> - AJAX-фильтрация, пагинация и поиск (Fetch API) </br> - форма регистрации с валидацией </br> - сохранение заявок в базе данных </br> - email-уведомления (upcoming / on-demand) </br> - динамическое обновление интерфейса без перезагрузки </br> - адаптация верстки под WordPress"
+      "en": "- custom WordPress & WooCommerce theme </br> - hub, categories and subcategories architecture </br> - custom catalog filters </br> - custom mega menu & page redirects </br> - ACF / SCF custom fields </br> - Webpack JS/SCSS bundling and code splitting",
+      "uk": "- кастомна тема WordPress та WooCommerce </br> - архітектура хабу, категорій і підкатегорій </br> - кастомні фільтри каталогу </br> - кастомне мегаменю та редиректи </br> - кастомні поля ACF / SCF </br> - збірка JS/SCSS у Webpack та поділ чанків",
+      "ru": "- кастомная тема WordPress и WooCommerce </br> - архитектура хаба, категорий и подкатегорий </br> - кастомные фильтры каталога </br> - кастомное мегаменю и редиректы </br> - кастомные поля ACF / SCF </br> - сборка JS/SCSS в Webpack и разделение чанков"
     },
-    "used": "[ HTML, CSS, JavaScript, PHP, MySQL ]",
+    "used": "[ WordPress, WooCommerce, PHP, MySQL, JavaScript, SCSS, Webpack, ACF/SCF ]",
     "pathImage": {
-      "srcsetWebp": "./images/worqlo.webp",
-      "defaultSrc": "./images/worqlo.jpg"
+      "srcsetWebp": "./images/ocparts.webp",
+      "defaultSrc": "./images/ocparts.jpg"
     },
     "thumbnailVisit": {
       "en": "Click on the photo to visit the website",
       "uk": "Натисніть на фото, щоб відвідати веб-сайт",
       "ru": "Нажмите на фотографию, чтобы перейти на сайт"
     },
-    "link": "https://worqlo.com/webinars/"
+    "link": "https://ocparts.com/"
   },
 
   {
@@ -57,65 +57,5 @@
       "ru": "Нажмите на фотографию, чтобы перейти на сайт"
     },
     "link": "https://www.oscarchat.ai/"
-  },
-
-  {
-    "name": "branding-image-making",
-    "visitBtn": {
-      "en": "Visit website",
-      "uk": "Переглянути веб-сайт",
-      "ru": "Посетить веб-сайт"
-    },
-    "description": {
-      "en": "A demo landing page designed for a portfolio. </br> </br> Implemented responsive layout, style structure in SCSS, and interactive elements in JavaScript, including form processing.",
-      "uk": "Демонстраційний лендинг розроблений для портфоліо. </br> </br> Реалізована адаптивна верстка, структура стилів на SCSS та інтерактивні елементи на JavaScript, включаючи обробку форми.",
-      "ru": "Демонстрационный лендинг, разработанный для портфолио. </br> </br> Реализована адаптивная верстка, структура стилей на SCSS и интерактивные элементы на JavaScript, включая обработку формы."
-    },
-    "features": {
-      "en": "- semantic HTML markup </br> - style architecture in SCSS </br> - adaptive layout </br> - interactive elements in JavaScript </br> - client-side form processing",
-      "uk": "- семантична HTML-розмітка </br> - архітектура стилів на SCSS </br> - адаптивна верстка </br> - інтерактивні елементи на JavaScript </br> - обробка форми на стороні клієнта",
-      "ru": "- семантическая HTML-разметка </br> - архитектура стилей на SCSS </br> - адаптивная верстка </br> - интерактивные элементы на JavaScript </br> - обработка формы на стороне клиента"
-    },
-    "used": "[ HTML, SCSS/CSS, JavaScript ]",
-    "pathImage": {
-      "srcsetWebp": "./images/branding-image-making.webp",
-      "defaultSrc": "./images/branding-image-making.jpg"
-    },
-    "thumbnailVisit": {
-      "en": "Click on the photo to visit the website",
-      "uk": "Натисніть на фото, щоб відвідати веб-сайт",
-      "ru": "Нажмите на фотографию, чтобы перейти на сайт"
-    },
-    "link": "https://tetris3099.github.io/Branding-Image-making/"
-  },
-
-  {
-    "name": "webstudio",
-    "visitBtn": {
-      "en": "Visit website",
-      "uk": "Переглянути веб-сайт",
-      "ru": "Посетить веб-сайт"
-    },
-    "description": {
-      "en": "A demo project developed for a portfolio. </br> </br> The site consists of two pages: the home page and the portfolio page. It features responsive layout, semantic HTML markup, and a JavaScript modal window.",
-      "uk": "Демонстраційний проект, розроблений для портфоліо. </br> </br> Сайт складається з двох сторінок: головної та сторінки портфоліо. Реалізована адаптивна верстка, семантична HTML-розмітка та модальне вікно на JavaScript.",
-      "ru": "Демонстрационный проект, разработанный для портфолио. </br> </br> Сайт состоит из двух страниц: главной и страницы портфолио. Реализована адаптивная верстка, семантическая HTML-разметка и модальное окно на JavaScript."
-    },
-    "features": {
-      "en": "- semantic HTML markup </br> - adaptive layout </br> - SCSS style architecture",
-      "uk": "- семантична HTML-розмітка </br> - адаптивна верстка </br> - архітектура стилів на SCSS",
-      "ru": "- семантическая HTML-разметка </br> - адаптивная верстка </br> - архитектура стилей на SCSS"
-    },
-    "used": "[ HTML, SCSS/CSS, JavaScript ]",
-    "pathImage": {
-      "srcsetWebp": "./images/webstudio.webp",
-      "defaultSrc": "./images/webstudio.jpg"
-    },
-    "thumbnailVisit": {
-      "en": "Click on the photo to visit the website",
-      "uk": "Натисніть на фото, щоб відвідати веб-сайт",
-      "ru": "Нажмите на фотографию, чтобы перейти на сайт"
-    },
-    "link": "https://tetris3099.github.io/web-studio/"
   }
 ]
