@@ -261,7 +261,7 @@ body.dark-mode .content {
 }
 @media screen and (min-width: 1200px) {
   .content {
-    padding: 0 30px 15px 90px;
+    padding: 0 30px 15px 50px;
   }
 }
 
