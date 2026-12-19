@@ -37,16 +37,16 @@
       "ru": "Посетить веб-сайт"
     },
     "description": {
-      "en": "Development and adaptation of pages for the marketing tools platform. </br> </br> The following pages were implemented: Blog, Pricing, Single Post, as well as a mobile version of the homepage.",
-      "uk": "Розробка та адаптація сторінок для платформи маркетингових інструментів. </br> </br> Реалізовані сторінки: Blog, Pricing, Single Post, а також мобільна версія головної сторінки.",
-      "ru": "Разработка и адаптация страниц для платформы маркетинговых инструментов. </br> </br> Реализованы страницы: Blog, Pricing, Single Post, а также мобильная версия главной страницы."
+      "en": "WordPress marketing and conversion site for a SaaS product. </br> </br> Redesigned Pricing, Blog, and Single Post pages, added a Free Forever page, updated the mobile homepage, and handled local-to-live migration and AJAX filtering fixes.",
+      "uk": "Маркетинговий та конверсійний сайт на WordPress для SaaS-продукту. </br> </br> Виконано редизайн сторінок Pricing, Blog і Single Post, додано сторінку Free Forever, оновлено мобільну головну та закрито міграцію й правки AJAX-фільтрації.",
+      "ru": "Маркетинговый и конверсионный сайт на WordPress для SaaS-продукта. </br> </br> Выполнен редизайн страниц Pricing, Blog и Single Post, добавлена страница Free Forever, обновлена мобильная главная и закрыты миграция с правками AJAX-фильтрации."
     },
     "features": {
-      "en": "- semantic HTML markup </br> - adaptive </br> - interactive elements in JavaScript </br> - blog pagination </br> - post filtering </br> - layout adaptation for WordPress",
-      "uk": "- семантична HTML-розмітка </br> - адаптивна верстка </br> - інтерактивні елементи на JavaScript </br> - пагінація блогу </br> - фільтрація постів </br> - адаптація верстки під WordPress",
-      "ru": "- семантическая HTML-разметка </br> - адаптивная верстка </br> - интерактивные элементы на JavaScript </br> - пагинация блога </br> - фильтрация постов </br> - адаптация верстки под WordPress"
+      "en": "- conversion-focused Pricing & Free Forever pages </br> - Blog & Single Post redesign with pagination and filtering </br> - mobile homepage overhaul and responsive layout </br> - WordPress theme updates & custom JS interactions </br> - local-to-live migration, URL/prefix fixes & AJAX filtering </br> - social sharing integrations and release checks",
+      "uk": "- сторінки Pricing та Free Forever з фокусом на конверсію </br> - редизайн Blog і Single Post із пагінацією та фільтрацією </br> - оновлення мобільної головної та адаптивної верстки </br> - доробки теми WordPress та інтерактивність на JS </br> - перенос з локального середовища, правки префіксів/URL і AJAX-фільтрів </br> - інтеграція шарингу та перевірка перед релізом",
+      "ru": "- страницы Pricing и Free Forever с упором на конверсию </br> - редизайн Blog и Single Post с пагинацией и фильтрацией </br> - обновление мобильной главной и адаптивной вёрстки </br> - доработки темы WordPress и интерактивность на JS </br> - перенос с локального окружения, правки префиксов/URL и AJAX-фильтров </br> - интеграция шаринга и проверка перед релизом"
     },
-    "used": "[ HTML, CSS, JavaScript, PHP ]",
+    "used": "[ WordPress, WooCommerce, PHP, MySQL, JavaScript, AJAX, HTML, CSS ]",
     "pathImage": {
       "srcsetWebp": "./images/oscarchat.webp",
       "defaultSrc": "./images/oscarchat.jpg"
